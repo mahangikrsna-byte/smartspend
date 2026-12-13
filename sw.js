@@ -1,5 +1,5 @@
-const CACHE = "smartspend-mxkih2tx";
-const FILES = ["./","index.html","manifest.webmanifest","favicon.svg","icon-192.png","icon-512.png","theme-init.js","assets/index-Dw4o_P1p.js","assets/pdf-B5hdmj_1.js","assets/read-cob8iiAj.js","assets/src-DB_byIlJ.js","assets/index-BU08Z3kY.css","assets/manrope-cyrillic-wght-normal-Dvxsihut.woff2","assets/manrope-greek-wght-normal-DL7QRZyv.woff2","assets/manrope-latin-ext-wght-normal-Ch3YOpNY.woff2","assets/manrope-latin-wght-normal-DHIcAJRg.woff2","assets/manrope-vietnamese-wght-normal-usUDDRr7.woff2"];
+const CACHE = "smartspend-mxmglofl";
+const FILES = ["./","index.html","manifest.webmanifest","favicon.svg","icon-192.png","icon-512.png","theme-init.js","assets/index-7g75-wgn.js","assets/pdf-B5hdmj_1.js","assets/read-70FT-OlQ.js","assets/src-D0aisS7d.js","assets/index-9D0VrYZi.css","assets/manrope-cyrillic-wght-normal-Dvxsihut.woff2","assets/manrope-greek-wght-normal-DL7QRZyv.woff2","assets/manrope-latin-ext-wght-normal-Ch3YOpNY.woff2","assets/manrope-latin-wght-normal-DHIcAJRg.woff2","assets/manrope-vietnamese-wght-normal-usUDDRr7.woff2"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
 const OCR = "ss-ocr-v1"; // the reading engines: fetched on the first scan, then kept across app updates
 self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE && k !== OCR).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
